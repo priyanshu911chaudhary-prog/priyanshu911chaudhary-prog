@@ -28,29 +28,29 @@ I enjoy working across the stack, with a particular interest in **code intellige
 
 I work across the stack, choosing tools based on the problem rather than forcing a fixed stack.
 
-**Languages**
+**Languages** — TypeScript · JavaScript · C++ · Python
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,cpp,py&titles=true" alt="TypeScript, JavaScript, C++, Python" />
+  <img src="https://skillicons.dev/icons?i=ts,js,cpp,py&theme=dark&perline=4" alt="TypeScript, JavaScript, C++, Python" />
 </p>
 
-**Frontend**
+**Frontend** — React · Next.js · Vite · HTML · CSS · Tailwind CSS
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,vite,html,css,tailwind&titles=true" alt="React, Next.js, Vite, HTML, CSS, Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,html,css,tailwind&theme=dark&perline=6" alt="React, Next.js, Vite, HTML, CSS, Tailwind CSS" />
 </p>
 
 **Backend & databases**
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,express,postgres,mongodb,redis,prisma,rabbitmq&titles=true" alt="Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma, RabbitMQ" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis,prisma,rabbitmq&theme=dark&perline=7" alt="Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma, RabbitMQ" />
 </p>
 
 **Tools, testing & cloud**
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,docker,linux,githubactions,aws,vitest,playwright&titles=true" alt="Git, GitHub, Docker, Linux, GitHub Actions, AWS, Vitest, Playwright" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws&theme=dark&perline=6" alt="Git, GitHub, Docker, Linux, GitHub Actions, AWS, Vitest, Playwright" />
 </p>
 
 **3D, motion & AI**
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=threejs,gsap,langchain&titles=true" alt="Three.js, GSAP, LangChain" />
+  <img src="https://skillicons.dev/icons?i=threejs,figma&theme=dark&perline=4" alt="Three.js, GSAP, LangChain" />
 </p>
 
 **Also working with:** Fastify, pgvector, BullMQ, embeddings, retrieval-augmented generation, LangGraph, Gemini, Zustand, TanStack Query, Recharts, and Zod.
@@ -68,9 +68,10 @@ I'm open to software engineering internship opportunities, thoughtful collaborat
 
 <p>
   <a href="https://www.linkedin.com/in/priyanshu-94678a30b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:priyanshu911chaudhary@gmail.com">Email me</a> ·
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=priyanshu911chaudhary%40gmail.com">Open Gmail compose</a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=priyanshu911chaudhary%40gmail.com"><img src="https://img.shields.io/badge/Gmail-Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me via Gmail" /></a>
 </p>
+
+<sub>Email: [priyanshu911chaudhary@gmail.com](mailto:priyanshu911chaudhary@gmail.com)</sub>
 
 ---
 
