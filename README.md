@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/banner.svg" alt="Priyanshu Chaudhary — Software Developer" width="100%" />
+  <img src="assets/banner.svg" alt="Priyanshu — Software Developer" width="100%" />
 
   <p>
     <a href="https://www.linkedin.com/in/priyanshu-94678a30b/">LinkedIn</a> ·
@@ -24,76 +24,36 @@ I enjoy working across the stack, with a particular interest in **code intellige
 - Exploring how deterministic analysis can give developers and coding agents better context with less noise.
 - Interested in software engineering internships and collaborating on useful developer-focused products.
 
-## Featured work
+## Tech stack
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/priyanshu911chaudhary-prog/Archon">Archon</a></h3>
-      <p><strong>Codebase intelligence &amp; change-impact analysis</strong></p>
-      <p>Turns JavaScript and TypeScript repositories into navigable dependency graphs for code exploration, search, and understanding the potential impact of changes.</p>
-      <p><sub>TypeScript · Next.js · Fastify · PostgreSQL · pgvector · Redis</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/priyanshu911chaudhary-prog/PRism-CodeReviewPlatform">PRism</a></h3>
-      <p><strong>AI-assisted pull request review</strong></p>
-      <p>Helps teams review GitHub pull requests with repository-aware feedback, private pre-review, and findings that can be followed across revisions.</p>
-      <p><sub>TypeScript · Next.js · PostgreSQL · Prisma · RabbitMQ · Gemini · LangGraph</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/priyanshu911chaudhary-prog/fit-PRO">fit-PRO</a></h3>
-      <p><strong>Fitness journal &amp; AI coaching</strong></p>
-      <p>A fitness tracking application for recording workouts, monitoring nutrition and progress, and using AI-assisted plans and coaching.</p>
-      <p><sub>TypeScript · Next.js · MongoDB · Redis · Gemini</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/priyanshu911chaudhary-prog/Finance-Dashboard-react">Finance Dashboard</a></h3>
-      <p><strong>Personal finance &amp; data visualization</strong></p>
-      <p>A local-first dashboard for managing transactions, wallets, budgets, and savings goals with interactive financial analytics.</p>
-      <p><sub>React · Vite · Zustand · TanStack Query · Recharts · Zod</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/priyanshu911chaudhary-prog/Web-dev-agency-react">Net-Craft Studio</a></h3>
-      <p><strong>Creative web experience</strong></p>
-      <p>An agency website featuring scroll-linked canvas animation, page transitions, and an interactive client enquiry flow.</p>
-      <p><sub>React · GSAP · ScrollTrigger · Lenis · Tailwind CSS</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/priyanshu911chaudhary-prog/Fizzi-Product-landingPage">Fizzi</a></h3>
-      <p><strong>Interactive 3D product landing page</strong></p>
-      <p>A fictional product experience with real-time 3D visuals, scroll-driven camera movement, and animated materials.</p>
-      <p><sub>JavaScript · Three.js · GSAP · Vite · Tailwind CSS</sub></p>
-    </td>
-  </tr>
-</table>
+I work across the stack, choosing tools based on the problem rather than forcing a fixed stack.
 
-## Technologies
-
+**Languages**
 <p>
-  <strong>Languages</strong><br />
-  <img src="https://skillicons.dev/icons?i=ts,js,cpp,py" alt="TypeScript, JavaScript, C++, Python" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,cpp,py&titles=true" alt="TypeScript, JavaScript, C++, Python" />
 </p>
 
+**Frontend**
 <p>
-  <strong>Frontend</strong><br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,html,css,tailwind" alt="React, Next.js, Vite, HTML, CSS, Tailwind CSS" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,vite,html,css,tailwind&titles=true" alt="React, Next.js, Vite, HTML, CSS, Tailwind CSS" />
 </p>
 
+**Backend & databases**
 <p>
-  <strong>Backend &amp; data</strong><br />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastify,postgres,mongodb,redis,prisma" alt="Node.js, Express, Fastify, PostgreSQL, MongoDB, Redis, Prisma" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,express,postgres,mongodb,redis,prisma,rabbitmq&titles=true" alt="Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma, RabbitMQ" />
 </p>
 
+**Tools, testing & cloud**
 <p>
-  <strong>Tools &amp; platforms</strong><br />
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws" alt="Git, GitHub, Docker, Linux, GitHub Actions, AWS" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,docker,linux,githubactions,aws,vitest,playwright&titles=true" alt="Git, GitHub, Docker, Linux, GitHub Actions, AWS, Vitest, Playwright" />
 </p>
 
-**Also working with:** Fastify, pgvector, BullMQ, RabbitMQ, Vitest, Playwright, embeddings, retrieval-augmented generation, LangChain, LangGraph, and Gemini.
+**3D, motion & AI**
+<p>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=threejs,gsap,langchain&titles=true" alt="Three.js, GSAP, LangChain" />
+</p>
+
+**Also working with:** Fastify, pgvector, BullMQ, embeddings, retrieval-augmented generation, LangGraph, Gemini, Zustand, TanStack Query, Recharts, and Zod.
 
 ## What I'm focused on
 
@@ -108,7 +68,8 @@ I'm open to software engineering internship opportunities, thoughtful collaborat
 
 <p>
   <a href="https://www.linkedin.com/in/priyanshu-94678a30b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:priyanshu911chaudhary@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" /></a>
+  <a href="mailto:priyanshu911chaudhary@gmail.com">Email me</a> ·
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=priyanshu911chaudhary%40gmail.com">Open Gmail compose</a>
 </p>
 
 ---
