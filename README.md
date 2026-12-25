@@ -38,20 +38,24 @@ I work across the stack, choosing tools based on the problem rather than forcing
   <img src="https://skillicons.dev/icons?i=react,nextjs,vite,html,css,tailwind&theme=dark&perline=6" alt="React, Next.js, Vite, HTML, CSS, Tailwind CSS" />
 </p>
 
-**Backend & databases**
+**Backend & databases** — Node.js · Express · PostgreSQL · MongoDB · Redis · Prisma · RabbitMQ
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis,prisma,rabbitmq&theme=dark&perline=7" alt="Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma, RabbitMQ" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgresql,mongodb,redis,prisma&theme=dark&perline=6" alt="Node.js, Express, PostgreSQL, MongoDB, Redis, Prisma" />
 </p>
 
-**Tools, testing & cloud**
+**Tools & cloud** — Git · GitHub · Docker · Linux · GitHub Actions · AWS
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws&theme=dark&perline=6" alt="Git, GitHub, Docker, Linux, GitHub Actions, AWS, Vitest, Playwright" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws&theme=dark&perline=6" alt="Git, GitHub, Docker, Linux, GitHub Actions, AWS" />
 </p>
 
-**3D, motion & AI**
+**Testing** — Vitest · Playwright
+
+**3D & design** — Three.js · Figma
 <p>
-  <img src="https://skillicons.dev/icons?i=threejs,figma&theme=dark&perline=4" alt="Three.js, GSAP, LangChain" />
+  <img src="https://skillicons.dev/icons?i=threejs,figma&theme=dark&perline=2" alt="Three.js, Figma" />
 </p>
+
+**Motion & AI** — GSAP · LangChain · LangGraph · Gemini
 
 **Also working with:** Fastify, pgvector, BullMQ, embeddings, retrieval-augmented generation, LangGraph, Gemini, Zustand, TanStack Query, Recharts, and Zod.
 
