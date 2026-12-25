@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/banner.svg" alt="Priyanshu — Software Developer" width="100%" />
+  <img src="assets/banner.png" alt="Priyanshu — Software Developer" width="100%" />
 
   <p>
     <a href="https://www.linkedin.com/in/priyanshu-94678a30b/">LinkedIn</a> ·
